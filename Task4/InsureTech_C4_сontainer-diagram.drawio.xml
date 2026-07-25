@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36">
   <diagram id="51zmUan4mFf6pz3q3UUt" name="InsureTech">
-    <mxGraphModel dx="673" dy="1569" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2828" dy="2851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -14,12 +14,15 @@
             <mxGeometry height="120" width="240" x="490" y="670" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="042BbS7NVuu10WjHgneT-8" edge="1" parent="1" source="uZ0quFO-MIEIE11IO5jD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;">
+        <mxCell id="042BbS7NVuu10WjHgneT-8" edge="1" parent="1" source="uZ0quFO-MIEIE11IO5jD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.098;exitY=-0.002;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.102;entryY=1.009;entryDx=0;entryDy=0;entryPerimeter=0;startSize=14;endSize=14;" target="uZ0quFO-MIEIE11IO5jD-4">
           <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="514.51" y="429.81" />
+            </Array>
             <mxPoint x="549.8275862068965" y="320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="042BbS7NVuu10WjHgneT-9" connectable="0" parent="042BbS7NVuu10WjHgneT-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Решение страховой&lt;/div&gt;[SSE]" vertex="1">
+        <mxCell id="042BbS7NVuu10WjHgneT-9" connectable="0" parent="042BbS7NVuu10WjHgneT-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Предложения ОСАГО&lt;/div&gt;[SSE]" vertex="1">
           <mxGeometry relative="1" x="0.2534" y="1" as="geometry">
             <mxPoint y="-8" as="offset" />
           </mxGeometry>
@@ -36,11 +39,11 @@
         </object>
         <object placeholders="1" c4Type="Relationship" c4Technology="REST" c4Description="1. Получения тарифов&#xa;2. Создание заявок на страховки" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="uZ0quFO-MIEIE11IO5jD-5">
           <mxCell edge="1" parent="1" source="uZ0quFO-MIEIE11IO5jD-4" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;" target="uZ0quFO-MIEIE11IO5jD-3">
-            <mxGeometry relative="1" width="240" x="0.2727" as="geometry">
+            <mxGeometry relative="1" width="240" x="-0.4545" as="geometry">
               <mxPoint as="offset" />
               <Array as="points">
-                <mxPoint x="660" y="380" />
-                <mxPoint x="660" y="380" />
+                <mxPoint x="710" y="400" />
+                <mxPoint x="710" y="400" />
               </Array>
               <mxPoint x="550" y="290" as="sourcePoint" />
               <mxPoint x="790" y="290" as="targetPoint" />
@@ -248,8 +251,8 @@
         </object>
         <object placeholders="1" c4Type="Relationship" c4Technology="REST" c4Description="Получение/сохранение &#xa;информации о клиентах" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="ckVUTfoMV_SZnMC_Z-Nl-4">
           <mxCell edge="1" parent="1" source="uZ0quFO-MIEIE11IO5jD-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;" target="ckVUTfoMV_SZnMC_Z-Nl-1">
-            <mxGeometry relative="1" width="240" as="geometry">
-              <mxPoint x="-1" as="offset" />
+            <mxGeometry relative="1" width="240" x="-0.0556" as="geometry">
+              <mxPoint as="offset" />
               <Array as="points">
                 <mxPoint x="830" y="460" />
                 <mxPoint x="830" y="280" />
@@ -312,6 +315,11 @@
         <mxCell id="8QcACFklx7CQ6Vs2qwhS-11" edge="1" parent="1" source="8QcACFklx7CQ6Vs2qwhS-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.739;entryY=0.002;entryDx=0;entryDy=0;entryPerimeter=0;startSize=14;endSize=14;exitX=0;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;" target="2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="WZxuTCrYegFUpV7q-woK-11" connectable="0" parent="8QcACFklx7CQ6Vs2qwhS-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Публикация&amp;nbsp;&lt;div&gt;предложений&lt;br&gt;ОСАГО&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3652" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="7" edge="1" parent="1" source="uZ0quFO-MIEIE11IO5jD-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.992;entryY=0.156;entryDx=0;entryDy=0;entryPerimeter=0;endSize=14;startSize=14;" target="2">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
@@ -328,19 +336,19 @@
         <mxCell id="8QcACFklx7CQ6Vs2qwhS-12" edge="1" parent="1" source="8QcACFklx7CQ6Vs2qwhS-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;endSize=14;startSize=14;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;" target="uZ0quFO-MIEIE11IO5jD-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="8QcACFklx7CQ6Vs2qwhS-14" connectable="0" parent="8QcACFklx7CQ6Vs2qwhS-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Отправка заявки на оформление ОСАГО&lt;div&gt;[REST / SOAP / GraphQL]&lt;/div&gt;" vertex="1">
+        <mxCell id="8QcACFklx7CQ6Vs2qwhS-14" connectable="0" parent="8QcACFklx7CQ6Vs2qwhS-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Отправка заявки на оформление ОСАГО&lt;div&gt;[REST]&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.3575" y="-4" as="geometry">
             <mxPoint x="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="8QcACFklx7CQ6Vs2qwhS-13" edge="1" parent="1" source="uZ0quFO-MIEIE11IO5jD-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;endSize=14;startSize=14;startArrow=none;startFill=0;endArrow=classic;endFill=1;" target="8QcACFklx7CQ6Vs2qwhS-8">
+        <mxCell id="8QcACFklx7CQ6Vs2qwhS-13" edge="1" parent="1" source="uZ0quFO-MIEIE11IO5jD-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;endSize=14;startSize=14;startArrow=classic;startFill=1;endArrow=none;endFill=0;" target="8QcACFklx7CQ6Vs2qwhS-8">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="2040" y="1210" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="8QcACFklx7CQ6Vs2qwhS-15" connectable="0" parent="8QcACFklx7CQ6Vs2qwhS-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Получение готового полиса&lt;br&gt;[REST / SOAP / GraphQL]" vertex="1">
+        <mxCell id="8QcACFklx7CQ6Vs2qwhS-15" connectable="0" parent="8QcACFklx7CQ6Vs2qwhS-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Получение предложения&lt;br&gt;[REST]" vertex="1">
           <mxGeometry relative="1" x="0.2425" y="-2" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -348,7 +356,7 @@
         <mxCell id="8QcACFklx7CQ6Vs2qwhS-16" edge="1" parent="1" source="8QcACFklx7CQ6Vs2qwhS-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.022;entryY=0.656;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;endSize=14;startSize=14;" target="2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="8QcACFklx7CQ6Vs2qwhS-17" connectable="0" parent="8QcACFklx7CQ6Vs2qwhS-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Заявка на оформление ОСАГО" vertex="1">
+        <mxCell id="8QcACFklx7CQ6Vs2qwhS-17" connectable="0" parent="8QcACFklx7CQ6Vs2qwhS-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Заявка на оформление&amp;nbsp;&lt;div&gt;ОСАГО&lt;/div&gt;&lt;div&gt;[Exactly-once]&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.7113" y="-1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -376,6 +384,23 @@
         </mxCell>
         <mxCell id="8QcACFklx7CQ6Vs2qwhS-25" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Circuit Breaker" vertex="1">
           <mxGeometry height="30" width="60" x="151" y="1809" as="geometry" />
+        </mxCell>
+        <mxCell id="WZxuTCrYegFUpV7q-woK-12" parent="1" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=quota" value="" vertex="1">
+          <mxGeometry height="48" width="50" x="1900" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="WZxuTCrYegFUpV7q-woK-13" parent="1" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=deploy" value="" vertex="1">
+          <mxGeometry height="48" width="50" x="1780" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="WZxuTCrYegFUpV7q-woK-15" parent="1" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=job" value="" vertex="1">
+          <mxGeometry height="48" width="50" x="1420" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="WZxuTCrYegFUpV7q-woK-16" edge="1" parent="1" source="uZ0quFO-MIEIE11IO5jD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endSize=14;startSize=14;" target="uZ0quFO-MIEIE11IO5jD-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WZxuTCrYegFUpV7q-woK-17" connectable="0" parent="WZxuTCrYegFUpV7q-woK-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Запрос на&amp;nbsp;&lt;div&gt;оформление ОСАГО&lt;/div&gt;&lt;div&gt;[REST]&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0402" y="2" as="geometry">
+            <mxPoint x="-2" y="13" as="offset" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
